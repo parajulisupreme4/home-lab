@@ -26,6 +26,7 @@ Builds, configs and troubleshooting notes are documented here.
 - [x] Windows Server 2025 domain controller, `lab.local` forest
 - [x] LabCorp OU structure, security groups and users
 - [x] Service desk practice: password resets, unlocks, leavers, moves, account expiry
+- [x] Account lockout policy, lockout investigation with Event ID 4740, and unlock ([write-up](troubleshooting/2026-12-account-lockout.md))  
 
 ## Planned
 - [x] Windows 11 client (CLIENT01) joined to `lab.local`
