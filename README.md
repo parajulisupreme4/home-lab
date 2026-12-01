@@ -39,3 +39,4 @@ Builds, configs and troubleshooting notes are documented here.
 - `active-directory/`: AD lab build steps, screenshots and scripts
 - `troubleshooting/`: write-ups of problems I diagnosed and fixed
 - `services/`: Docker Compose files and setup notes for each service (coming soon)
+- [`powershell-cheatsheet.md`](powershell-cheatsheet.md): commands used across the lab, grouped by task
