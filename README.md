@@ -28,8 +28,8 @@ Builds, configs and troubleshooting notes are documented here.
 - [x] Service desk practice: password resets, unlocks, leavers, moves, account expiry
 
 ## Planned
-- [ ] Windows 11 client (CLIENT01) joined to `lab.local`
-- [ ] Group Policy: password policy, mapped drives, desktop restrictions
+- [x] Windows 11 client (CLIENT01) joined to `lab.local`
+- [x] Group Policy: password policy, mapped drives, desktop restrictions
 - [ ] DHCP reservation and Tailscale remote access for the Ubuntu server
 - [ ] Uptime Kuma monitoring
 - [ ] Automated backups with restic
