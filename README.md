@@ -20,17 +20,19 @@ Builds, configs and troubleshooting notes are documented here.
 - `DC01`: Windows Server 2025 domain controller for `lab.local` (AD DS, DNS).
   See the [Active Directory lab write-up](active-directory/README.md).
 - Kali Linux + Metasploitable 2: penetration testing practice
+- CLIENT01: Windows 11 Enterprise client joined to the domain
 
 ## Completed
 - [x] Samba share access from Windows 11 ([troubleshooting write-up](troubleshooting/2026-11-samba-windows11-guest-access.md))
 - [x] Windows Server 2025 domain controller, `lab.local` forest
 - [x] LabCorp OU structure, security groups and users
 - [x] Service desk practice: password resets, unlocks, leavers, moves, account expiry
-- [x] Account lockout policy, lockout investigation with Event ID 4740, and unlock ([write-up](troubleshooting/2026-12-account-lockout.md))  
+- [x] Windows 11 client (CLIENT01) joined to `lab.local`
+- [x] First Group Policy (screen lock) linked to an OU and verified with gpresult
+- [x] Account lockout policy, lockout investigation with Event ID 4740, and unlock ([write-up](troubleshooting/2026-12-account-lockout.md))
 
 ## Planned
-- [x] Windows 11 client (CLIENT01) joined to `lab.local`
-- [x] Group Policy: password policy, mapped drives, desktop restrictions
+- [ ] Group Policy: mapped drives and desktop restrictions
 - [ ] DHCP reservation and Tailscale remote access for the Ubuntu server
 - [ ] Uptime Kuma monitoring
 - [ ] Automated backups with restic
