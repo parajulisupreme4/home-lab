@@ -74,6 +74,7 @@ lab.local
 - A domain controller needs a static IP and must use itself for DNS.
 - An account set to expire "End of 29 Dec" is stored as 30 Dec 00:00, a common
   source of confusion.
+  
 ## Windows 11 client (CLIENT01)
 
 Built a Windows 11 Enterprise Evaluation VM on the same LabNet network
@@ -99,6 +100,8 @@ Add-Computer -DomainName lab.local -NewName CLIENT01 -Credential LAB\Administrat
 
 CLIENT01 joined into the default Computers container, so I moved it to
 `LabCorp → Computers`, where Group Policy can be linked.
+
+![CLIENT01 in the default Computers container](images/20-client01-in-aduc.png)
 
 ## Group Policy: screen lock
 
@@ -129,4 +132,4 @@ After linking it to `LabCorp → Computers` and running `gpupdate /force`, the G
 ## Next
 
 - [ ] Map a network drive with Group Policy
-- [ ] Password and account lockout policy, then practise lockout tickets from CLIENT01
+
